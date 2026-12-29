@@ -13,20 +13,31 @@
 </head>
 <body>
 <h1>Política de privacidad</h1>
-<p><strong>Ámbar: Guardianes del Faro</strong> · <small>Última actualización: 26 de diciembre de 2026</small></p>
+<p><strong>Ámbar: Guardianes del Faro</strong> · <small>Última actualización: 29 de diciembre de 2026</small></p>
 
 <h2>En pocas palabras</h2>
-<p>La app no pide cuenta y no envía nada a ningún servidor nuestro: tu partida se queda en tu dispositivo. Muestra anuncios de Google AdMob, que usa datos del dispositivo para mostrarlos y medirlos. Las compras, si haces alguna, las procesa Google Play.</p>
+<p>La app no pide cuenta ni correo. Guarda tu partida en tu dispositivo y una copia en la nube, bajo un código al azar que no dice quién eres; puedes borrarla cuando quieras. Muestra anuncios de Google AdMob, que usa datos del dispositivo para mostrarlos y medirlos. Las compras, si haces alguna, las procesa Google Play.</p>
 
 <h2>Qué guarda la app y dónde</h2>
-<p>Tu progreso (islas ganadas y estrellas), tus puntuaciones, tus gemas y lo que compras en la tienda del juego, tus islas del Constructor, el nombre que eliges para los eventos y tus ajustes se guardan solo en el almacenamiento de la app, en tu dispositivo. Si tienes activada la copia de seguridad de Android, Google puede incluir esos datos en la copia de tu dispositivo, según la configuración de tu cuenta de Google.</p>
+<p>Tu progreso (islas ganadas y estrellas), tus puntuaciones, tus gemas y lo que compras en la tienda del juego, tus islas del Constructor, el nombre que eliges y tus ajustes se guardan en el almacenamiento de la app, en tu dispositivo. Si tienes activada la copia de seguridad de Android, Google puede incluir esos datos en la copia de tu dispositivo, según la configuración de tu cuenta de Google.</p>
+
+<h2>Tu perfil en la nube</h2>
+<p>La primera vez que se abre con conexión, la app crea un código de 16 letras y cifras al azar y guarda con él una ficha en Google Firebase (Cloud Firestore), un servicio de Google que usamos como base de datos, con servidores en Estados Unidos. La ficha contiene:</p>
+<ul>
+<li>el código y el nombre que hayas escrito en el juego, si cambiaste el que viene puesto (no pongas tu nombre real si no quieres);</li>
+<li>tus islas ganadas, estrellas y gemas, y qué compras para siempre tienes;</li>
+<li>una copia de tu partida;</li>
+<li>el idioma, la versión de la app, el día en que se creó la ficha y tu última visita.</li>
+</ul>
+<p>Sirve para que recuperes tu partida en otro teléfono, escribiendo allí tu código, y para que sepamos cómo avanzan los jugadores y mejoremos el juego. No la vendemos ni la compartimos con nadie más, y no la usamos para anuncios. Viaja cifrada. Quien tenga tu código puede abrir tu partida: no lo compartas. Como en cualquier conexión a internet, Google recibe la dirección IP al guardar la ficha; nosotros no la guardamos en ella.</p>
+<p>La ficha se conserva hasta que la borres (más abajo, «Borrar tus datos»).</p>
 
 <h2>Qué no hace</h2>
 <ul>
 <li>No pide registro ni correo electrónico.</li>
-<li>No usa analítica propia ni nos envía estadísticas de uso.</li>
+<li>No usa herramientas de analítica: de tu juego solo recibimos la ficha descrita arriba.</li>
 <li>No pide permiso para usar tu ubicación, tus contactos, tu cámara ni tus archivos.</li>
-<li>No se conecta a ningún servidor nuestro: el juego entero va dentro de la app. Solo usan la red los anuncios de Google AdMob, la tienda de Google Play, para los precios y las compras, y el duelo en vivo entre dos dispositivos, cuando tú lo abres (más abajo).</li>
+<li>No descarga el juego de internet: va entero dentro de la app. Solo usan la red tu perfil en la nube, los anuncios de Google AdMob, la tienda de Google Play, para los precios y las compras, y el duelo en vivo entre dos dispositivos, cuando tú lo abres (más abajo).</li>
 </ul>
 
 <h2>Eventos con códigos</h2>
@@ -37,10 +48,10 @@
 <p>El duelo en vivo entre dos dispositivos usa la red solo cuando tú lo abres. Tu dispositivo se conecta directamente con el de tu rival, en su red local (la misma WiFi), sin pasar por ningún servidor ni por terceros. Para encontrarse, los dos intercambian dos códigos con datos técnicos de la conexión, entre ellos la dirección de tu dispositivo en esa red: mándalos solo a la persona con la que vas a jugar. Por esa conexión solo viajan las órdenes de la partida y el nombre que hayas escrito. Al acabar, o al cerrar la app, la conexión se cierra y no queda nada guardado de ella.</p>
 
 <h2>Compras</h2>
-<p>Puedes comprar paquetes de gemas y el modo Constructor con dinero real a través de Google Play. El pago lo procesa Google según sus condiciones y su <a href="https://policies.google.com/privacy">política de privacidad</a>: nosotros no vemos ni guardamos tus datos de pago. La app recibe de Google Play el producto comprado y una ficha de la compra, los usa para darte lo comprado una sola vez y guarda el final de esa ficha solo en tu dispositivo.</p>
+<p>Puedes comprar paquetes de gemas, el modo Constructor y «Sin anuncios» con dinero real a través de Google Play. El pago lo procesa Google según sus condiciones y su <a href="https://policies.google.com/privacy">política de privacidad</a>: nosotros no vemos ni guardamos tus datos de pago. La app recibe de Google Play el producto comprado y una ficha de la compra, los usa para darte lo comprado una sola vez y guarda el final de esa ficha en tu partida.</p>
 
 <h2>Anuncios</h2>
-<p>La app muestra anuncios de Google AdMob de dos tipos: los que eliges ver a cambio de una recompensa, y uno a pantalla completa, de vez en cuando, al salir de una partida terminada. Nunca salen durante una partida.</p>
+<p>La app muestra anuncios de Google AdMob de dos tipos: los que eliges ver a cambio de una recompensa, y uno a pantalla completa, de vez en cuando, al salir de una partida terminada. Nunca salen durante una partida. Si compras «Sin anuncios», no se muestra ni se pide ninguno.</p>
 <p>Para mostrarlos, limitarlos, medirlos y evitar el fraude, Google puede recoger y tratar el identificador de publicidad y otros identificadores del dispositivo, la dirección IP (de la que se puede deducir una ubicación aproximada), tus interacciones con los anuncios e información técnica del dispositivo y de su funcionamiento. Lo hace según <a href="https://policies.google.com/technologies/partner-sites">cómo usa Google los datos de las apps que usan sus servicios</a>. Nosotros solo vemos cifras totales, que no te identifican.</p>
 <ul>
 <li>Donde la ley lo pide (por ejemplo, en el Espacio Económico Europeo, el Reino Unido y Suiza), la app te pregunta antes, y puedes cambiar tu respuesta en Perfil → Privacidad → Opciones de privacidad de los anuncios.</li>
@@ -52,7 +63,11 @@
 <p>La app está dirigida a personas de 13 años o más. No está pensada para menores de esa edad ni les pide datos.</p>
 
 <h2>Borrar tus datos</h2>
-<p>Como todo está en tu dispositivo, basta con borrar los datos de la app en los ajustes de Android o desinstalarla. Los datos que trata Google por los anuncios se gestionan con el identificador de publicidad de tu dispositivo y en tu cuenta de Google.</p>
+<ul>
+<li><strong>De la nube:</strong> en Perfil → Tu partida en la nube → «Borrar mis datos de la nube». La ficha se borra en el momento y la app deja de guardarla. Hazlo antes de desinstalar. Si ya desinstalaste la app, escríbenos con tu código y la borramos.</li>
+<li><strong>De tu dispositivo:</strong> borra los datos de la app en los ajustes de Android o desinstálala.</li>
+</ul>
+<p>Los datos que trata Google por los anuncios se gestionan con el identificador de publicidad de tu dispositivo y en tu cuenta de Google.</p>
 
 <h2>Contacto</h2>
 <p>Desarrollador: MasterFede. Para cualquier duda sobre esta política o sobre tus datos, escribe a <a href="mailto:friedrickms@gmail.com">friedrickms@gmail.com</a> (la misma dirección de contacto de la ficha de la app en Google Play).</p>
